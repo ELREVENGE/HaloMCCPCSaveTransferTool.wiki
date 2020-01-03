@@ -15,4 +15,4 @@ C:\Users\[Username]\AppData\LocalLow\MCC\LocalFiles\[XUID]
 C:\Users\[Username]\Documents\
 
 **Where do I set it?**
-Anywhere you want
+Anywhere you want, this can be useful if you're sending your maps to others instead of just installing them on your machine.
