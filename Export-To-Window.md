@@ -1,0 +1,3 @@
+This window is used to determine where to save the new files to. It's meant to speed up the process of installing the maps so you don't have to find the correct folder each time you export. 
+
+If a location is not set up in the [Settings](https://github.com/ELREVENGE/HaloSaveTransferTool/wiki/Settings) tab you won't be able to select it in the **Export To** window. Other will always be available even if it's unset in [Settings](https://github.com/ELREVENGE/HaloSaveTransferTool/wiki/Settings).
