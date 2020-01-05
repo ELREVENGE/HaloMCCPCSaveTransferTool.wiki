@@ -3,3 +3,4 @@
 * [Exporting](https://github.com/ELREVENGE/HaloSaveTransferTool/wiki/Exporting)
 * [Export To Window](https://github.com/ELREVENGE/HaloSaveTransferTool/wiki/Export-To-Window)
 * [Export Failed Window](https://github.com/ELREVENGE/HaloSaveTransferTool/wiki/Export-Failed)
+* [Help](https://github.com/ELREVENGE/HaloSaveTransferTool/wiki/Help)
