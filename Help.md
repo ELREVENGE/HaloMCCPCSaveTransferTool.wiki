@@ -1,1 +1,9 @@
-There is nothing here yet but documentation and more will be coming soon.
+# FAQ
+## The installer doesn't work
+After seeing [Issue #1](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/issues/1) I now release a version without the installer. If the most recent version without the installer doesn't work then feel free to start a new Issue.
+***
+## What am I supposed to do get the settings tab set up?
+Look at the [Settings](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/wiki/Settings) page to see where each location should be set up to for all buttons to be available.
+***
+## I had a file fail to export what now?
+Usually this is simply because the file name isn't valid or there is already a file that exists with that name. All files that failed to export will be listed in the [Export Failed](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/wiki/Export-Failed) window
