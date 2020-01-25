@@ -3,3 +3,4 @@ When one or more file fails to export this window will open. It lists many thing
 There's a fix already exists errors button at the top of the window that when pressed will attempt to resolve names by renaming the file as **filename (#)** where filename is the file's name and # is incremented by 1 until it finds a name that hasn't been taken.
 
 When all errors have been resolved the window will close automatically.
+**Note File names do not affect the names of the files in game.**
