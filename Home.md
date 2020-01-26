@@ -5,10 +5,9 @@
 * Extract Game Types
 * Place files in proper Private or Built In location
 * Extract multiple files at a time
-## Future Features
-* Extract screenshots (**in dev branch**) 
-* Update checker (**in dev branch** will only run when the program starts)
-## Potential Features 
+* Extract screenshots as jpgs
+* Update checker (Only run when the program starts and can be turned off in settings)
+## Potential Future Features 
 * Importing of screenshots to in game (not implemented in game yet)
 * Importing of films and clips into game (not implemented in game yet)
 * Exporting of films and clips to PC usable format (unsure of how to convert to PC usable format yet)
