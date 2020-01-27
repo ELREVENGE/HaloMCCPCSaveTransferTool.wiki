@@ -1,3 +1,4 @@
+[Video Tutorial](https://www.youtube.com/watch?v=cszgzKikHdE) 
 # FAQ
 ## The installer doesn't work
 After seeing [Issue #1](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/issues/1) I now release a version without the installer. If the most recent version without the installer doesn't work then feel free to start a new Issue.
