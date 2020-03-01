@@ -8,5 +8,5 @@ Look at the [Settings](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/wi
 ***
 ## I had a file fail to export what now?
 Usually this is simply because the file name isn't valid or there is already a file that exists with that name. All files that failed to export will be listed in the [Export Failed](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/wiki/Export-Failed) window
-##I still have an issue
+## I still have an issue
 Search for other issues or create an issue here.
