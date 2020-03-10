@@ -8,5 +8,7 @@ Look at the [Settings](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/wi
 ***
 ## I had a file fail to export what now?
 Usually this is simply because the file name isn't valid or there is already a file that exists with that name. All files that failed to export will be listed in the [Export Failed](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/wiki/Export-Failed) window
+## The program didn't find any files
+Check if Horizon can see the files and if it can submit a [issue](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/issues).
 ## I still have an issue
-Search for other issues or create an issue here.
+Search for other issues or create an issue [here](https://github.com/ELREVENGE/HaloMCCPCSaveTransferTool/issues).
