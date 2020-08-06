@@ -1,5 +1,8 @@
 # Welcome to the HaloSaveTransferTool wiki!
 ## [Video Tutorial](https://www.youtube.com/watch?v=cszgzKikHdE) 
+## Current Games Supported 
+* Halo 3
+* Halo: Reach
 ## Current Features
 * Extract Maps
 * Extract Game Types
