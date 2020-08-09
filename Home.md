@@ -1,8 +1,9 @@
 # Welcome to the HaloSaveTransferTool wiki!
 ## [Video Tutorial](https://www.youtube.com/watch?v=cszgzKikHdE) 
 ## Current Games Supported 
-* Halo 3
 * Halo: Reach
+* Halo 3
+* Halo 3: ODST
 ## Current Features
 * Extract Maps
 * Extract Game Types
@@ -12,5 +13,5 @@
 * Update checker (Only run when the program starts and can be turned off in settings)
 ## Potential Future Features 
 * Importing of films and clips into game (files seem to be diffrent on PC diffrent compared to xbox)
-* Support for titles like ODST and 4
+* Support for titles like 4
 * Multithreading loading and exporting process (want to implement more features and clean code before converting to multithreaded code. [See why](https://i.imgflip.com/1xeza4.jpg) [this is much easier for now](https://pics.me.me/core9-core10-core8-gpu-core5-core7-core4-core6-core3-core2-42174241.png) [but it will eventually turn into this.](https://pics.me.me/my-multi-threaded-program-my-cpu-cores-rip-threads-31659176.png))
