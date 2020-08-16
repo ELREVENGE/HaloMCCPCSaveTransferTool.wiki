@@ -14,5 +14,5 @@
 ## Potential Future Features 
 * Easily manage and add downloaded maps and game types in the in built and private locations
 * Importing of films and clips into game (files seem to be different on PC different compared to xbox)
-* Support for titles like 4
+* Support for titles like Halo 4
 * Multi threading loading and exporting process (want to implement more features and clean code before converting to multi threaded code. [See why](https://i.imgflip.com/1xeza4.jpg) [this is much easier for now](https://pics.me.me/core9-core10-core8-gpu-core5-core7-core4-core6-core3-core2-42174241.png) [but it will eventually turn into this.](https://pics.me.me/my-multi-threaded-program-my-cpu-cores-rip-threads-31659176.png))
