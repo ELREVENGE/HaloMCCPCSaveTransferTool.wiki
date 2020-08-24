@@ -1,0 +1,1 @@
+This page will explain the window that helps resolve exceptions thrown when managing files. This text is currently a placeholder but the page will be filled out more when the next release is published.
